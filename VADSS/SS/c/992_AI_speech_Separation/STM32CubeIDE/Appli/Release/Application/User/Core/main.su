@@ -1,0 +1,15 @@
+../../../../../../STM32Cube_FW_N6_V1.0.0/Drivers/STM32N6xx_HAL_Driver/Inc/stm32n6xx_ll_bus.h:1407:22:LL_AHB4_GRP1_EnableClock	8	static
+../Application/User/Core/main.c:1845:13:stop_recording	16	static,ignoring_inline_asm
+../Application/User/Core/main.c:1720:13:start_playback	56	static,ignoring_inline_asm
+../Application/User/Core/main.c:177:6:DWT_Init	0	static
+../Application/User/Core/main.c:184:6:sys_delay_us	8	static
+../Application/User/Core/main.c:192:6:Debug_HardFault_Handler	56	static,ignoring_inline_asm
+../Application/User/Core/main.c:1045:6:MX_RIF_Init	72	static
+../Application/User/Core/main.c:1382:6:MX_XSPI2_Init	24	static,ignoring_inline_asm
+../Application/User/Core/main.c:1968:5:ai_voice_process	96	static,ignoring_inline_asm
+../Application/User/Core/main.c:255:5:main	208	static,ignoring_inline_asm
+../Application/User/Core/main.c:2119:5:ai_voice_processold	256	static,ignoring_inline_asm
+../Application/User/Core/main.c:2738:6:HAL_SAI_RxHalfCpltCallback	0	static
+../Application/User/Core/main.c:2748:6:HAL_SAI_RxCpltCallback	8	static
+../Application/User/Core/main.c:2795:6:HAL_SAI_TxCpltCallback	24	static
+../Application/User/Core/main.c:2845:6:Error_Handler	0	static,ignoring_inline_asm

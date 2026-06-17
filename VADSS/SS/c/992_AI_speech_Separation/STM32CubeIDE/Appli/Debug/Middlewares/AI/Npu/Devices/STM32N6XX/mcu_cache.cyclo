@@ -1,0 +1,8 @@
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:3:5:mcu_cache_enable	4
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:9:5:mcu_cache_disable	3
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:15:5:mcu_cache_invalidate	5
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:23:5:mcu_cache_clean	5
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:31:5:mcu_cache_clean_invalidate	5
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:39:5:mcu_cache_invalidate_range	5
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:47:5:mcu_cache_clean_range	5
+C:/STproj/Software_Package/Middlewares/AI/Npu/Devices/STM32N6XX/mcu_cache.c:53:6:mcu_cache_clean_invalidate_range	5

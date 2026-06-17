@@ -1,0 +1,4 @@
+C:/STproj/Software_Package/Middlewares/AI/Npu/ll_aton/ll_aton_cipher.c:31:5:LL_Streng_EncryptionInit	8	static
+C:/STproj/Software_Package/Middlewares/AI/Npu/ll_aton/ll_aton_cipher.c:58:5:LL_Busif_SetKeys	12	static
+C:/STproj/Software_Package/Middlewares/AI/Npu/ll_aton/ll_aton_cipher.c:94:5:LL_EpochCtrl_EncryptionInit	8	static
+C:/STproj/Software_Package/Middlewares/AI/Npu/ll_aton/ll_aton_cipher.c:121:5:LL_DmaCypherInit	176	static

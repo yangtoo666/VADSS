@@ -1,0 +1,12 @@
+../Drivers/BSP/ES8388/es8388.c:30:9:es8388_init	8	static
+../Drivers/BSP/ES8388/es8388.c:73:9:es8388_write_reg	16	static
+../Drivers/BSP/ES8388/es8388.c:105:9:es8388_read_reg	24	static
+../Drivers/BSP/ES8388/es8388.c:152:6:es8388_sai_cfg	16	static
+../Drivers/BSP/ES8388/es8388.c:164:6:es8388_hpvol_set	16	static
+../Drivers/BSP/ES8388/es8388.c:180:6:es8388_spkvol_set	16	static
+../Drivers/BSP/ES8388/es8388.c:196:6:es8388_3d_set	16	static
+../Drivers/BSP/ES8388/es8388.c:208:6:es8388_adda_cfg	24	static
+../Drivers/BSP/ES8388/es8388.c:225:6:es8388_output_cfg	24	static
+../Drivers/BSP/ES8388/es8388.c:238:6:es8388_mic_gain	16	static
+../Drivers/BSP/ES8388/es8388.c:256:6:es8388_alc_ctrl	24	static
+../Drivers/BSP/ES8388/es8388.c:273:6:es8388_input_cfg	16	static

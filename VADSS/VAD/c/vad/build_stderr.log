@@ -1,0 +1,446 @@
+GEN_TARGET_SRC = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.c
+PRECOMPILE_TARGET = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.etypes
+TARGET_INCLUDE = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/chips/ws63/nv/nv_config/include;/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/utils/common_headers/native
+BGTP_PROJECT=ws63
+BGTP_ROM_VERSION=false
+BGTP_DEVICE_ONLY=false
+BG COMMON BTH_ROM_LIST:__null__
+BTH_ROM_LIST:__null__
+GEN_TARGET_SRC = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.c
+PRECOMPILE_TARGET = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.etypes
+TARGET_INCLUDE = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/chips/ws63/nv/nv_config/include;/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/utils/common_headers/native
+BGTP_PROJECT=ws63
+BGTP_ROM_VERSION=false
+BGTP_DEVICE_ONLY=false
+BG COMMON BTH_ROM_LIST:__null__
+BTH_ROM_LIST:__null__
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/build/script/./../../build/config/target_config/ws63/menuconfig/acore/ws63_liteos_app.config:250: warning: I2S_SUPPORT_DMA (defined at drivers/drivers/driver/i2s/Kconfig:17) set more than once. Old value "n", new value "y".
+LOSCFG_PLATFORM is set to ws63
+LOSCFG_COMPILER_GNU_BINUTILS is set to y
+LOSCFG_COMPILER_GCC is set to y
+LOSCFG_COMPILER_TOOLCHAIN_MUSL is set to y
+LOSCFG_COMPILER_RISCV_GCC_MUSL is set to y
+LOSCFG_COMPILER_RISCV_UNKNOWN is set to y
+LOSCFG_RISCV_COMPILER_OPTIONS_USER_DEFINED is set to 
+LOSCFG_RISCV_COMPILER_OPTIONS_LDM_STM is set to y
+LOSCFG_RISCV_COMPILER_OPTIONS_EMIT_LLI is set to y
+LOSCFG_COMPILER_OPTIMIZE_SIZE is set to y
+LOSCFG_FAMILY_AIOT is set to y
+LOSCFG_FAMILY is set to aiot
+LOSCFG_PLATFORM is set to ws63
+LOSCFG_PLATFORM_WS63 is set to y
+LOSCFG_USING_BOARD_LD is set to y
+LOSCFG_USING_BOARD_RESET_VECTOR is set to y
+LOSCFG_ARCH_FPU_ENABLE is set to y
+LOSCFG_APC_ENABLE is set to y
+LOSCFG_ARCH_PMU is set to y
+LOSCFG_ARCH_RISCV32 is set to y
+LOSCFG_ARCH_RISCV_RV32IMC is set to y
+LOSCFG_ARCH_RISCV_RV32F is set to y
+LOSCFG_ARCH_LINXCORE_131 is set to y
+LOSCFG_KERNEL_MIN is set to y
+LOSCFG_SCHED is set to y
+LOSCFG_SCHED_SQ is set to y
+LOSCFG_TASK_JOINABLE is set to y
+LOSCFG_BASE_CORE_TIMESLICE is set to y
+LOSCFG_BASE_CORE_TIMESLICE_TIMEOUT is set to 2
+LOSCFG_BASE_CORE_TSK_MONITOR is set to y
+LOSCFG_TASK_STACK_DYNAMIC_ALLOCATION is set to y
+LOSCFG_BASE_CORE_TSK_LIMIT is set to 28
+LOSCFG_BASE_CORE_TSK_MIN_STACK_SIZE is set to 1024
+LOSCFG_BASE_CORE_TSK_DEFAULT_STACK_SIZE is set to 2048
+LOSCFG_BASE_CORE_TSK_SWTMR_STACK_SIZE is set to 2048
+LOSCFG_BASE_CORE_TSK_IDLE_STACK_SIZE is set to 1024
+LOSCFG_BASE_CORE_TSK_DEFAULT_PRIO is set to 10
+LOSCFG_BASE_CORE_TICK_PER_SECOND is set to 100
+LOSCFG_BASE_CORE_USE_SINGLE_LIST is set to y
+LOSCFG_STARTUP_STACK_SIZE is set to 0x4000
+LOSCFG_KERNEL_MEM_ALLOC is set to y
+LOSCFG_KERNEL_MEM_BESTFIT is set to y
+LOSCFG_KERNEL_MEM_SLAB_EXTENTION is set to y
+LOSCFG_MEM_TASK_STAT is set to y
+LOSCFG_ARCH_INTERRUPT_TAKEOVER is set to y
+LOSCFG_ARCH_INTERRUPT_PREEMPTION is set to y
+LOSCFG_HWI_PRE_POST_PROCESS is set to y
+LOSCFG_HWI_WITH_ARG is set to y
+LOSCFG_IRQ_STACK_SIZE is set to 0x2000
+LOSCFG_NMI_STACK_SIZE is set to 0x800
+LOSCFG_PLATFORM_HWI_LIMIT is set to 96
+LOSCFG_HWI_PRIO_LIMIT is set to 7
+LOSCFG_EXC_STACK_SIZE is set to 0x800
+LOSCFG_BASE_CORE_SWTMR is set to y
+LOSCFG_BASE_CORE_SWTMR_LIMIT is set to 16
+LOSCFG_BASE_IPC_QUEUE is set to y
+LOSCFG_QUEUE_DYNAMIC_ALLOCATION is set to y
+LOSCFG_BASE_IPC_QUEUE_LIMIT is set to 16
+LOSCFG_BASE_IPC_EVENT is set to y
+LOSCFG_BASE_IPC_MUX is set to y
+LOSCFG_MUTEX_WAITMODE_PRIO is set to y
+LOSCFG_BASE_IPC_MUX_LIMIT is set to 60
+LOSCFG_BASE_IPC_SEM is set to y
+LOSCFG_BASE_IPC_SEM_LIMIT is set to 32
+LOSCFG_KERNEL_PRINTF is set to y
+LOSCFG_KERNEL_PRINTF_SIZE_EXTEND is set to y
+LOSCFG_KERNEL_RINGBUF is set to y
+LOSCFG_BASE_CORE_SYS_RES_CHECK is set to y
+LOSCFG_LIB_LIBC is set to y
+LOSCFG_LIB_LIBM is set to y
+LOSCFG_LIB_FORMAT is set to y
+LOSCFG_COMPAT_CMSIS is set to y
+LOSCFG_COMPAT_CMSIS_VER_2 is set to y
+LOSCFG_COMPAT_LINUX is set to y
+LOSCFG_COMPAT_LINUX_PENDLIST is set to y
+LOSCFG_COMPAT_LINUX_TIMER is set to y
+LOSCFG_COMPAT_LINUX_COMPLETION is set to y
+LOSCFG_COMPAT_LINUX_WAITQUEUE is set to y
+LOSCFG_COMPAT_LINUX_DRIVER_BASE is set to y
+LOSCFG_NET_IPERF is set to y
+LOSCFG_BACKTRACE is set to y
+LOSCFG_DEBUG_RESOURCE_INFO is set to y
+LOSCFG_SERIAL_OUTPUT_ENABLE is set to y
+LOSCFG_KERNEL_CPUP is set to y
+LOSCFG_DRIVERS_BASE is set to y
+LOSCFG_RISCV_HIMIDEERV200_PLIC is set to y
+LOSCFG_TIMER_VENDOR is set to y
+LOSCFG_DRIVERS_UART_VENDOR is set to y
+LOSCFG_DRIVERS_SIMPLE_UART is set to y
+LOSCFG_CC_NO_STACKPROTECTOR is set to y
+LOSCFG_COMPAT_RT_THREAD is set to y
+LOSCFG_QUEUE_STATIC_ALLOCATION is set to y
+LOSCFG_TASK_STACK_STATIC_ALLOCATION is set to y
+LOSCFG_HWI_PRE_POST_PROCESS is set to y
+LOSCFG_DEBUG_KERNEL is set to y
+LOSCFG_COMPAT_LINUX_COMPLETION is set to y
+LOSCFG_COMPAT_LINUX_WAITQUEUE is set to y
+CMAKE_TOOLCHAIN_FILE is defined ahead, skip auto-config compiler
+CMAKE_TOOLCHAIN_FILE is defined ahead, skip auto-config compiler
+OUT:/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/ws63-liteos-app/kernel/liteos/liteos_v208.5.0
+LITEOS_MODULE_DEP_LIBS_PATH:
+LITEOS_DEP_LIBS_INT:
+LITEOS_DEP_LIBS_EXT:gcc;gcc_eh
+LITEOS_BASELIB:m;gcc;gcc_eh
+LOS_INTF_DEP_TARGETS:
+GEN_TARGET_SRC = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.c
+PRECOMPILE_TARGET = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/output/ws63/acore/acore.etypes
+TARGET_INCLUDE = /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/chips/ws63/nv/nv_config/include;/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/utils/common_headers/native
+Build wifi device with rom repo!
+BGTP_PROJECT=ws63
+BGTP_ROM_VERSION=true
+BGTP_DEVICE_ONLY=false
+BG COMMON BTH_ROM_LIST:__null__
+BTH_ROM_LIST:__null__
+BTH_ROM_LIST:__null__
+BTH_PUBLIC_HEADER_LIST=
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c: In function ‘coap_send_internal’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1512:7: warning: jump skips variable initialization [-Wjump-misses-init]
+       goto error;
+       ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1617:1: note: label ‘error’ defined here
+ error:
+ ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1605:17: note: ‘node’ declared here
+   coap_queue_t *node = coap_new_node();
+                 ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1525:5: warning: jump skips variable initialization [-Wjump-misses-init]
+     goto error;
+     ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1617:1: note: label ‘error’ defined here
+ error:
+ ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1605:17: note: ‘node’ declared here
+   coap_queue_t *node = coap_new_node();
+                 ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1582:5: warning: jump skips variable initialization [-Wjump-misses-init]
+     goto error;
+     ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1617:1: note: label ‘error’ defined here
+ error:
+ ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/libcoap/libcoap/src/coap_net.c:1605:17: note: ‘node’ declared here
+   coap_queue_t *node = coap_new_node();
+                 ^~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c: In function ‘mbedtls_mpi_exp_mod’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2204:5: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+     MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &W[x_index], j ) );
+     ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2205:5: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+     MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &W[1],  j ) );
+     ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2206:5: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+     MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &T, j * 2 ) );
+     ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2214:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_copy( &Apos, A ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2240:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_mod_mpi( &W[1], A, N ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2244:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &W[1], N->n + 1 ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2247:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_copy( &W[1], A ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2256:5: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+     MBEDTLS_MPI_CHK( mbedtls_mpi_copy( &W[x_index], &RR ) );
+     ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2274:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &W[j], N->n + 1 ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2275:9: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+         MBEDTLS_MPI_CHK( mbedtls_mpi_copy( &W[j], &W[1]    ) );
+         ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2285:13: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+             MBEDTLS_MPI_CHK( mbedtls_mpi_grow( &W[i], N->n + 1 ) );
+             ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:40:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/include/mbedtls/bignum.h:56:13: warning: jump skips variable initialization [-Wjump-misses-init]
+             goto cleanup;        \
+             ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2286:13: note: in expansion of macro ‘MBEDTLS_MPI_CHK’
+             MBEDTLS_MPI_CHK( mbedtls_mpi_copy( &W[i], &W[i - 1] ) );
+             ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2396:1: note: label ‘cleanup’ defined here
+ cleanup:
+ ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/bignum.c:2295:12: note: ‘exponent_bits_in_window’ declared here
+     size_t exponent_bits_in_window = 0;
+            ^~~~~~~~~~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/ecdsa.c: In function ‘ecdsa_verify_restartable’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/ecdsa.c:546:29: warning: passing argument 2 of ‘get_curve_type’ from incompatible pointer type [-Wincompatible-pointer-types]
+     get_curve_type(grp->id, &curve_type, &klen);
+                             ^
+In file included from /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/library/ecdsa.c:526:0:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/internal_include/ecc_harden_common.h:13:6: note: expected ‘drv_pke_ecc_curve_type * {aka enum <anonymous> *}’ but argument is of type ‘mbedtls_alt_ecp_curve_type * {aka enum <anonymous> *}’
+ void get_curve_type( mbedtls_ecp_group_id grp_id, drv_pke_ecc_curve_type *curve_type, unsigned int *klen );
+      ^~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/ecc_harden.c:55:12: warning: ‘ecdsa_sig_alloc’ defined but not used [-Wunused-function]
+ static int ecdsa_sig_alloc( const unsigned int klen, drv_pke_ecc_sig *sig )
+            ^~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c: In function ‘inner_alloc_pub_key’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c:59:31: warning: unused variable ‘e_len’ [-Wunused-variable]
+     size_t size_align, n_len, e_len = 0;
+                               ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c:59:24: warning: unused variable ‘n_len’ [-Wunused-variable]
+     size_t size_align, n_len, e_len = 0;
+                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c: In function ‘inner_alloc_priv_key_and_out_buf’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c:106:31: warning: unused variable ‘d_len’ [-Wunused-variable]
+     size_t size_align, n_len, d_len = 0;
+                               ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa_harden_adapt.c:106:24: warning: unused variable ‘n_len’ [-Wunused-variable]
+     size_t size_align, n_len, d_len = 0;
+                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsaes_oaep_encrypt’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:733:35: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                             int (*f_rng)(void *, unsigned char *, size_t),
+                                   ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:734:35: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                             void *p_rng,
+                                   ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsaes_pkcs1_v15_encrypt’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:785:20: warning: unused variable ‘p’ [-Wunused-variable]
+     unsigned char *p = output;
+                    ^
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:784:9: warning: unused variable ‘ret’ [-Wunused-variable]
+     int ret = MBEDTLS_ERR_ERROR_CORRUPTION_DETECTED;
+         ^~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:783:12: warning: unused variable ‘nb_pad’ [-Wunused-variable]
+     size_t nb_pad, olen;
+            ^~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:778:40: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                                  int (*f_rng)(void *, unsigned char *, size_t),
+                                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:779:40: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                                  void *p_rng, size_t ilen,
+                                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsaes_oaep_decrypt’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:848:35: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                             int (*f_rng)(void *, unsigned char *, size_t),
+                                   ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:849:35: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                             void *p_rng,
+                                   ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsaes_pkcs1_v15_decrypt’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:899:40: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                                  int (*f_rng)(void *, unsigned char *, size_t),
+                                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:900:40: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                                  void *p_rng,
+                                        ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘rsa_rsassa_pss_sign’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:967:32: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                          int (*f_rng)(void *, unsigned char *, size_t),
+                                ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:968:32: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                          void *p_rng,
+                                ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:972:30: warning: unused parameter ‘saltlen’ [-Wunused-parameter]
+                          int saltlen,
+                              ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsassa_pss_sign_ext’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1004:59: warning: unused parameter ‘ctx’ [-Wunused-parameter]
+ int mbedtls_rsa_rsassa_pss_sign_ext( mbedtls_rsa_context *ctx,
+                                                           ^~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1005:32: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                          int (*f_rng)(void *, unsigned char *, size_t),
+                                ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1006:32: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                          void *p_rng,
+                                ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1007:44: warning: unused parameter ‘md_alg’ [-Wunused-parameter]
+                          mbedtls_md_type_t md_alg,
+                                            ^~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1008:39: warning: unused parameter ‘hashlen’ [-Wunused-parameter]
+                          unsigned int hashlen,
+                                       ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1009:47: warning: unused parameter ‘hash’ [-Wunused-parameter]
+                          const unsigned char *hash,
+                                               ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1010:30: warning: unused parameter ‘saltlen’ [-Wunused-parameter]
+                          int saltlen,
+                              ^~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1011:41: warning: unused parameter ‘sig’ [-Wunused-parameter]
+                          unsigned char *sig )
+                                         ^~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsassa_pkcs1_v15_sign’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1043:38: warning: unused parameter ‘f_rng’ [-Wunused-parameter]
+                                int (*f_rng)(void *, unsigned char *, size_t),
+                                      ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1044:38: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+                                void *p_rng,
+                                      ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c: In function ‘mbedtls_rsa_rsassa_pss_verify_ext’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/rsa.c:1122:36: warning: unused parameter ‘expected_salt_len’ [-Wunused-parameter]
+                                int expected_salt_len,
+                                    ^~~~~~~~~~~~~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/ecp.c: In function ‘mbedtls_ecp_mul_restartable’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/ecp.c:139:58: warning: unused parameter ‘p_rng’ [-Wunused-parameter]
+     int (*f_rng)(void *, unsigned char *, size_t), void *p_rng,
+                                                          ^~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/mbedtls/mbedtls_v3.1.0/harden/src/connect_src/ecp.c:140:30: warning: unused parameter ‘rs_ctx’ [-Wunused-parameter]
+     mbedtls_ecp_restart_ctx *rs_ctx)
+                              ^~~~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/lvgl/src/stdlib/builtin/lv_tlsf.c: In function ‘default_walker’:
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/lvgl/src/stdlib/builtin/lv_tlsf.c:887:35: warning: unused parameter ‘ptr’ [-Wunused-parameter]
+ static void default_walker(void * ptr, size_t size, int used, void * user)
+                                   ^~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/lvgl/src/stdlib/builtin/lv_tlsf.c:887:47: warning: unused parameter ‘size’ [-Wunused-parameter]
+ static void default_walker(void * ptr, size_t size, int used, void * user)
+                                               ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/open_source/lvgl/src/stdlib/builtin/lv_tlsf.c:887:57: warning: unused parameter ‘used’ [-Wunused-parameter]
+ static void default_walker(void * ptr, size_t size, int used, void * user)
+                                                         ^~~~
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/tools/bin/compiler/riscv/cc_riscv32_musl_105/cc_riscv32_musl_fp/bin/../lib/gcc/riscv32-linux-musl/7.3.0/../../../../riscv32-linux-musl/bin/ld: warning: alignment 2 of symbol `__errno' in /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/kernel/liteos/liteos_v208.5.0/ws63-liteos-app/libc.a(errno.c.obj) is smaller than 4 in /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/utils/ai_mcu/lib/libmicro_runtime.a(weight0.c.o)
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/tools/bin/compiler/riscv/cc_riscv32_musl_105/cc_riscv32_musl_fp/bin/../lib/gcc/riscv32-linux-musl/7.3.0/../../../../riscv32-linux-musl/bin/ld: warning: size of symbol `__errno' changed from 4 in /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/middleware/utils/ai_mcu/lib/libmicro_runtime.a(weight0.c.o) to 54 in /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/kernel/liteos/liteos_v208.5.0/ws63-liteos-app/libc.a(errno.c.obj)
+/home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/tools/bin/compiler/riscv/cc_riscv32_musl_105/cc_riscv32_musl_fp/bin/../lib/gcc/riscv32-linux-musl/7.3.0/../../../../riscv32-linux-musl/bin/ld: warning: type of symbol `__errno' changed from 1 to 2 in /home/yangtoo/hispark_ai_root/hispark_ai/src/fbb_ws63/src/kernel/liteos/liteos_v208.5.0/ws63-liteos-app/libc.a(errno.c.obj)

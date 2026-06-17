@@ -1,0 +1,13 @@
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:73:6:NMI_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:88:6:HardFault_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:103:6:MemManage_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:118:6:BusFault_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:133:6:UsageFault_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:148:6:SecureFault_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:163:6:SVC_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:176:6:DebugMon_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:189:6:PendSV_Handler	4	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:202:6:SysTick_Handler	8	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:223:6:GPDMA1_Channel1_IRQHandler	8	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:237:6:GPDMA1_Channel2_IRQHandler	8	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/Appli/Core/Src/stm32n6xx_it.c:251:6:USART1_IRQHandler	8	static

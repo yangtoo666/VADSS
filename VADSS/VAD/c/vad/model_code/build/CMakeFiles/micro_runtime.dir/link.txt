@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmicro_runtime.a CMakeFiles/micro_runtime.dir/src/model.c.o CMakeFiles/micro_runtime.dir/src/tensor.c.o CMakeFiles/micro_runtime.dir/src/allocator.c.o CMakeFiles/micro_runtime.dir/src/context.c.o CMakeFiles/micro_runtime.dir/src/model0/model0.c.o CMakeFiles/micro_runtime.dir/src/model0/net0.c.o CMakeFiles/micro_runtime.dir/src/model0/weight0.c.o
+/usr/bin/ranlib libmicro_runtime.a

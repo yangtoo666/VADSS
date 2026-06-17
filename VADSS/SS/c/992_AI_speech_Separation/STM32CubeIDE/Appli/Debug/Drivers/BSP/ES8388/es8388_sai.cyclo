@@ -1,0 +1,11 @@
+../Drivers/BSP/ES8388/es8388_sai.c:42:9:es8388_sai_clock_config	5
+../Drivers/BSP/ES8388/es8388_sai.c:84:9:es8388_sai_init_tx	11
+../Drivers/BSP/ES8388/es8388_sai.c:260:9:es8388_sai_init_rx	11
+../Drivers/BSP/ES8388/es8388_sai.c:424:6:es8388_sai_tx_dma_cplt_user_cb_register	1
+../Drivers/BSP/ES8388/es8388_sai.c:434:6:es8388_sai_rx_dma_cplt_user_cb_register	1
+../Drivers/BSP/ES8388/es8388_sai.c:447:9:es8388_sai_tx_dma	2
+../Drivers/BSP/ES8388/es8388_sai.c:466:9:es8388_sai_rx_dma	2
+../Drivers/BSP/ES8388/es8388_sai.c:482:6:es8388_sai_tx_dma_cplt_handler	2
+../Drivers/BSP/ES8388/es8388_sai.c:496:6:es8388_sai_rx_dma_cplt_handler	2
+../Drivers/BSP/ES8388/es8388_sai.c:512:9:es8388_sai_tx_dma_is_busy	1
+../Drivers/BSP/ES8388/es8388_sai.c:524:9:es8388_sai_rx_dma_is_busy	1

@@ -1,0 +1,6 @@
+../../../../../../STM32Cube_FW_N6_V1.0.0/Drivers/STM32N6xx_HAL_Driver/Inc/stm32n6xx_ll_bus.h:1755:22:LL_AHB5_GRP1_EnableClock	8	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/stm32n6xx_hal_msp.c:63:6:HAL_MspInit	8	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/stm32n6xx_hal_msp.c:95:6:HAL_CACHEAXI_MspInit	0	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/stm32n6xx_hal_msp.c:118:6:HAL_CACHEAXI_MspDeInit	0	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/stm32n6xx_hal_msp.c:142:6:HAL_XSPI_MspInit	456	static
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/stm32n6xx_hal_msp.c:261:6:HAL_XSPI_MspDeInit	8	static

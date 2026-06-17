@@ -1,0 +1,6 @@
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/CMakeFiles/micro_runtime.dir
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/CMakeFiles/edit_cache.dir
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/CMakeFiles/rebuild_cache.dir
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/src/CMakeFiles/net.dir
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/src/CMakeFiles/edit_cache.dir
+/home/yangtoo/hispark_ai_root/hispark_ai/src/samples/oh/vad/model_code/build/src/CMakeFiles/rebuild_cache.dir

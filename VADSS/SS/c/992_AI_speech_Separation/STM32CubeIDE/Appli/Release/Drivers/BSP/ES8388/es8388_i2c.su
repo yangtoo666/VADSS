@@ -1,0 +1,9 @@
+../Drivers/BSP/ES8388/es8388_i2c.c:39:13:iic_delay	0	static
+../Drivers/BSP/ES8388/es8388_i2c.c:49:6:iic_start	8	static
+../Drivers/BSP/ES8388/es8388_i2c.c:65:6:iic_stop	8	static
+../Drivers/BSP/ES8388/es8388_i2c.c:29:6:iic_init	0	static
+../Drivers/BSP/ES8388/es8388_i2c.c:81:9:iic_wait_ack	16	static
+../Drivers/BSP/ES8388/es8388_i2c.c:113:6:iic_ack	8	static
+../Drivers/BSP/ES8388/es8388_i2c.c:130:6:iic_nack	8	static
+../Drivers/BSP/ES8388/es8388_i2c.c:145:6:iic_send_byte	16	static
+../Drivers/BSP/ES8388/es8388_i2c.c:166:9:iic_read_byte	16	static

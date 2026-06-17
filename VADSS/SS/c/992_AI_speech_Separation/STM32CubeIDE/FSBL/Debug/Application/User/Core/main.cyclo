@@ -1,0 +1,10 @@
+../../../../../../STM32Cube_FW_N6_V1.0.0/Drivers/STM32N6xx_HAL_Driver/Inc/stm32n6xx_ll_bus.h:879:22:LL_AHB1_GRP1_EnableClock	1
+../../../../../../STM32Cube_FW_N6_V1.0.0/Drivers/STM32N6xx_HAL_Driver/Inc/stm32n6xx_ll_bus.h:1407:22:LL_AHB4_GRP1_EnableClock	1
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:71:5:main	16
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:208:6:SystemClock_Config	8
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:315:13:MX_CACHEAXI_Init	2
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:338:13:MX_GPDMA1_Init	1
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:359:13:MX_XSPI1_Init	4
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:416:13:MX_XSPI2_Init	3
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:464:13:MX_GPIO_Init	1
+C:/STproj/Software_Package/Projects/99_Applications/992_AI_speech_Separation/FSBL/Core/Src/main.c:488:6:Error_Handler	1
